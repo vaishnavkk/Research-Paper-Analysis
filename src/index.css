@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F7F5EF;
+  --color-ink: #1B1F1D;
+  --color-muted: #5B635F;
+  --color-rule: #DAD6CB;
+  --color-green: #1F5C4A;
+  --color-green-tint: #E4EEE9;
+  --color-amber: #D9962B;
+  --color-amber-deep: #94671A;
+  --color-amber-tint: #F6E6C8;
+
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html {
+  background-color: var(--color-paper);
+  scroll-padding-top: 72px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.65;
+  font-weight: 400;
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(40px, 5.2vw, 72px);
+  line-height: 1.02;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 500;
+}
+
+small,
+.text-small {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+a {
+  color: var(--color-green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 2px;
+}
