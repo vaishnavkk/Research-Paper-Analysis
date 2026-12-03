@@ -69,7 +69,44 @@ a {
   text-underline-offset: 3px;
 }
 
+nav a,
+aside a,
+header a,
+#mobile-nav-panel a,
+.skip-link {
+  text-decoration: none;
+}
+
 :focus-visible {
   outline: 2px solid var(--color-green);
   outline-offset: 2px;
+}
+
+.hero-band {
+  background-color: #F7F5EF;
+  background-image:
+    linear-gradient(180deg, #1F5C4A 0%, #1F5C4A 58%, rgba(31, 92, 74, 0) 82%),
+    radial-gradient(95% 70% at 100% 100%, #D9962B 0%, #D9962B 34%, rgba(217, 150, 43, 0) 82%);
+}
+
+#hero-title {
+  font-size: clamp(30px, 8vw, 44px);
+  line-height: 1.02;
+  font-weight: 500;
+}
+
+@media (min-width: 1024px) {
+  .hero-band {
+    background-image:
+      linear-gradient(100deg, #1F5C4A 0%, #1F5C4A 60%, rgba(31, 92, 74, 0) 82%),
+      radial-gradient(78% 110% at 100% 0%, #D9962B 0%, #D9962B 36%, rgba(217, 150, 43, 0) 85%);
+  }
+
+  .hero-title-wrap {
+    max-width: min(620px, calc(60% - 48px));
+  }
+
+  #hero-title {
+    font-size: clamp(36px, 4.4vw, 60px);
+  }
 }
